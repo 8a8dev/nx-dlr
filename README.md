@@ -1,6 +1,6 @@
-# Decoding Motorola DLR/DTR walkie voice on a HackRF
+# NX-DLR: decoding Motorola DLR/DTR walkie voice on a HackRF
 
-31 December 2026
+By NX Services (Nexlify LLC), Vancouver, WA. 31 December 2026. Page: [localnx.com/nx-dlr](https://localnx.com/nx-dlr/)
 
 We decoded the voice on Motorola DLR/DTR 900 MHz walkies and built a decoder that runs on a HackRF One with a PortaPack, no PC needed.
 
@@ -196,10 +196,12 @@ All but the last row is from two recordings made on 30 December 2026.
 | Voice blocks from those hops | 91 of 92 |
 | 300 random blocks encoded with the formulas on this page, decoded by the app | 0 wrong bits of 176,400 |
 
-**Not tested yet:** a live walkie through the antenna into the finished app. The chip test skipped the radio input. We also haven’t tried recordings from other places or other sets of radios.
+Live walkies through the antenna into the finished app work too, heard on the HackRF.
+
+**Not tested yet:** recordings from other places or other sets of radios.
 
 ## Credit
 
-Ours: matching the patent to real DLR/DTR signals, the details it leaves out, the bit order into AMBE+2, the decoder and the HackRF app.
+NX Services: matching the patent to real DLR/DTR signals, the details it leaves out, the bit order into AMBE+2, the decoder and the HackRF app.
 
-Not ours: the format is Motorola’s and the codec is DVSI’s. The codec tables come from [mbelib](https://github.com/szechyjs/mbelib). The rules for clean speech come from [mbelib-neo](https://github.com/arancormonk/mbelib-neo) and [US 5,701,390](https://patents.google.com/patent/US5701390A/en). The app is built on [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware).
+Others: the format is Motorola’s and the codec is DVSI’s. The codec tables come from [mbelib](https://github.com/szechyjs/mbelib). The rules for clean speech come from [mbelib-neo](https://github.com/arancormonk/mbelib-neo) and [US 5,701,390](https://patents.google.com/patent/US5701390A/en). The app is built on [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware).
